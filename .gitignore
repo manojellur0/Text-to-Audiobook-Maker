@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+storage/audiobooks/*
+storage/chapters/*
+storage/temp/*
+storage/*.db
+logs/*.log
+!storage/audiobooks/.gitkeep
+!storage/chapters/.gitkeep
+!storage/temp/.gitkeep
+!logs/.gitkeep
